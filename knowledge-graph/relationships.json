@@ -1,0 +1,328 @@
+{
+  "relationships": [
+    {
+      "id": "rel_001",
+      "source": "clayton_christensen",
+      "target": "disruptive_innovation",
+      "type": "created",
+      "description": "Proposed disruptive innovation theory",
+      "weight": 1.0,
+      "time": "1995",
+      "evidence": ["Harvard Business Review article", "The Innovator's Dilemma book"],
+      "attributes": {
+        "contribution": "Foundational theory of innovation",
+        "impact": "Changed how companies think about innovation",
+        "recognition": "One of most influential business theories"
+      }
+    },
+    {
+      "id": "rel_002",
+      "source": "clayton_christensen",
+      "target": "innovators_dilemma",
+      "type": "created",
+      "description": "Developed innovator's dilemma concept",
+      "weight": 1.0,
+      "time": "1997",
+      "evidence": ["The Innovator's Dilemma book"],
+      "attributes": {
+        "contribution": "Explained why good companies fail",
+        "paradox": "Good management causes failure",
+        "application": "Widely used in strategy and management"
+      }
+    },
+    {
+      "id": "rel_003",
+      "source": "clayton_christensen",
+      "target": "jobs_to_be_done",
+      "type": "created",
+      "description": "Developed jobs-to-be-done theory",
+      "weight": 0.9,
+      "time": "2003",
+      "evidence": ["Harvard Business Review articles", "Competing Against Luck book"],
+      "attributes": {
+        "contribution": "User-centered innovation framework",
+        "insight": "People hire products to get jobs done",
+        "application": "Product design and marketing"
+      }
+    },
+    {
+      "id": "rel_004",
+      "source": "clayton_christensen",
+      "target": "rpv_framework",
+      "type": "created",
+      "description": "Developed RPV organizational framework",
+      "weight": 0.8,
+      "time": "1997",
+      "evidence": ["The Innovator's Dilemma book"],
+      "attributes": {
+        "contribution": "Organizational capability analysis tool",
+        "components": "Resources, Processes, Values",
+        "application": "Organizational design and change"
+      }
+    },
+    {
+      "id": "rel_005",
+      "source": "clayton_christensen",
+      "target": "the_innovators_dilemma_book",
+      "type": "authored",
+      "description": "Authored The Innovator's Dilemma",
+      "weight": 0.9,
+      "time": "1997",
+      "evidence": ["Book publication records"],
+      "attributes": {
+        "significance": "Seminal work on innovation",
+        "impact": "Over 1 million copies sold",
+        "translations": "20+ languages"
+      }
+    },
+    {
+      "id": "rel_006",
+      "source": "disruptive_innovation",
+      "target": "hard_disk_industry",
+      "type": "explains",
+      "description": "Hard disk industry is foundational case",
+      "weight": 0.9,
+      "time": "1997",
+      "evidence": ["The Innovator's Dilemma Chapter 2"],
+      "attributes": {
+        "case_significance": "Primary research case",
+        "pattern": "8-inch → 5.25-inch → 3.5-inch disruption",
+        "validation": "Empirical validation of theory"
+      }
+    },
+    {
+      "id": "rel_007",
+      "source": "disruptive_innovation",
+      "target": "steel_industry",
+      "type": "explains",
+      "description": "Steel industry mini-mill disruption",
+      "weight": 0.8,
+      "time": "1997",
+      "evidence": ["The Innovator's Dilemma Chapter 4"],
+      "attributes": {
+        "case_significance": "Manufacturing industry example",
+        "pattern": "Low-end disruption moving upmarket",
+        "company": "Nucor Steel as disruptor"
+      }
+    },
+    {
+      "id": "rel_008",
+      "source": "innovators_dilemma",
+      "target": "kodak",
+      "type": "explains",
+      "description": "Kodak exemplifies innovator's dilemma",
+      "weight": 0.9,
+      "time": "2012",
+      "evidence": ["Case studies", "Business school analyses"],
+      "attributes": {
+        "paradox": "Invented technology but couldn't commercialize",
+        "failure_reasons": ["Resource dependence", "Process conflict", "Values misalignment"],
+        "lesson": "Classic case of good management failure"
+      }
+    },
+    {
+      "id": "rel_009",
+      "source": "innovators_dilemma",
+      "target": "nokia",
+      "type": "explains",
+      "description": "Nokia shows innovator's dilemma in mobile",
+      "weight": 0.8,
+      "time": "2013",
+      "evidence": ["Case studies", "Industry analyses"],
+      "attributes": {
+        "paradox": "Market leader unable to adapt",
+        "failure_reasons": ["Organizational inertia", "Strategic misjudgment"],
+        "lesson": "Success can blind companies to disruption"
+      }
+    },
+    {
+      "id": "rel_010",
+      "source": "disruptive_innovation",
+      "target": "low_end_disruption",
+      "type": "includes",
+      "description": "Low-end disruption is one type",
+      "weight": 0.9,
+      "time": "1997",
+      "evidence": ["Theoretical framework"],
+      "attributes": {
+        "relationship": "Subtype relationship",
+        "characteristics": ["Enter from low-margin markets", "Move upmarket over time"],
+        "examples": ["Steel mini-mills", "5.25-inch hard disks"]
+      }
+    },
+    {
+      "id": "rel_011",
+      "source": "disruptive_innovation",
+      "target": "new_market_disruption",
+      "type": "includes",
+      "description": "New-market disruption is one type",
+      "weight": 0.9,
+      "time": "1997",
+      "evidence": ["Theoretical framework"],
+      "attributes": {
+        "relationship": "Subtype relationship",
+        "characteristics": ["Create new markets", "Serve non-consumers"],
+        "examples": ["Personal computers", "Digital cameras"]
+      }
+    },
+    {
+      "id": "rel_012",
+      "source": "sustaining_innovation",
+      "target": "disruptive_innovation",
+      "type": "contrasts",
+      "description": "Sustaining vs disruptive innovation",
+      "weight": 0.8,
+      "time": "1997",
+      "evidence": ["Theoretical distinction"],
+      "attributes": {
+        "contrast_dimensions": ["Market focus", "Performance trajectory", "Customer base"],
+        "strategic_implication": "Different management approaches needed",
+        "organizational_requirement": "Different capabilities"
+      }
+    },
+    {
+      "id": "rel_013",
+      "source": "rpv_framework",
+      "target": "organizational_capabilities",
+      "type": "defines",
+      "description": "RPV framework defines organizational capabilities",
+      "weight": 0.8,
+      "time": "1997",
+      "evidence": ["Theoretical framework"],
+      "attributes": {
+        "components": ["Resources", "Processes", "Values"],
+        "insight": "Capabilities determine what organizations can do",
+        "application": "Diagnose innovation barriers"
+      }
+    },
+    {
+      "id": "rel_014",
+      "source": "jobs_to_be_done",
+      "target": "non_consumers",
+      "type": "addresses",
+      "description": "Jobs theory addresses non-consumers",
+      "weight": 0.7,
+      "time": "2003",
+      "evidence": ["Theoretical development"],
+      "attributes": {
+        "insight": "Non-consumers have unmet jobs",
+        "approach": "Design solutions for their circumstances",
+        "opportunity": "Largest innovation potential"
+      }
+    },
+    {
+      "id": "rel_015",
+      "source": "netflix",
+      "target": "disruptive_innovation",
+      "type": "exemplifies",
+      "description": "Netflix exemplifies successful disruption",
+      "weight": 0.8,
+      "time": "2007-2013",
+      "evidence": ["Business case studies"],
+      "attributes": {
+        "pattern": "New-market disruption (DVD-by-mail)",
+        "self_disruption": "Transition to streaming",
+        "success_factors": ["Independent organization", "Long-term perspective"]
+      }
+    },
+    {
+      "id": "rel_016",
+      "source": "amazon",
+      "target": "disruptive_innovation",
+      "type": "exemplifies",
+      "description": "Amazon exemplifies platform disruption",
+      "weight": 0.8,
+      "time": "1994-present",
+      "evidence": ["Business case studies"],
+      "attributes": {
+        "pattern": "Low-end entry (books) → platform expansion",
+        "strategy": "Build platform from low-margin starting point",
+        "impact": "Disrupted multiple industries"
+      }
+    },
+    {
+      "id": "rel_017",
+      "source": "disruption_timing",
+      "target": "hard_disk_industry",
+      "type": "demonstrates",
+      "description": "Hard disk industry demonstrates disruption timing",
+      "weight": 0.7,
+      "time": "1997",
+      "evidence": ["Empirical data analysis"],
+      "attributes": {
+        "key_factor": "Performance overshoot enables disruption",
+        "timeframe": "Each wave 5-7 years",
+        "predictability": "Patterns observable in hindsight"
+      }
+    },
+    {
+      "id": "rel_018",
+      "source": "innovation_portfolio",
+      "target": "sustaining_innovation",
+      "type": "includes",
+      "description": "Portfolio includes sustaining innovation",
+      "weight": 0.7,
+      "time": "2003",
+      "evidence": ["The Innovator's Solution book"],
+      "attributes": {
+        "role": "Maintain current business",
+        "management": "Existing organization and processes",
+        "metrics": "Short-term financial performance"
+      }
+    },
+    {
+      "id": "rel_019",
+      "source": "innovation_portfolio",
+      "target": "disruptive_innovation",
+      "type": "includes",
+      "description": "Portfolio includes disruptive innovation",
+      "weight": 0.7,
+      "time": "2003",
+      "evidence": ["The Innovator's Solution book"],
+      "attributes": {
+        "role": "Create future growth",
+        "management": "Independent organization needed",
+        "metrics": "Learning and market creation"
+      }
+    },
+    {
+      "id": "rel_020",
+      "source": "value_networks",
+      "target": "disruptive_innovation",
+      "type": "enables",
+      "description": "New value networks enable disruption",
+      "weight": 0.7,
+      "time": "1997",
+      "evidence": ["Theoretical framework"],
+      "attributes": {
+        "mechanism": "Disruption creates new value networks",
+        "implication": "Competition between networks, not products",
+        "strategic_choice": "Which value network to compete in"
+      }
+    }
+  ],
+  "metadata": {
+    "total_relationships": 20,
+    "relationship_types": {
+      "created": 4,
+      "authored": 1,
+      "explains": 4,
+      "includes": 4,
+      "contrasts": 1,
+      "defines": 1,
+      "addresses": 1,
+      "exemplifies": 2,
+      "demonstrates": 1,
+      "enables": 1
+    },
+    "weight_distribution": {
+      "1.0": 2,
+      "0.9": 4,
+      "0.8": 9,
+      "0.7": 5
+    },
+    "created_date": "2026-04-20",
+    "version": "1.0",
+    "source": "Clayton Christensen research summary and relationship analysis"
+  }
+}

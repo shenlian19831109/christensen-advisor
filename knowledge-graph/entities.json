@@ -1,0 +1,338 @@
+{
+  "entities": [
+    {
+      "id": "clayton_christensen",
+      "name": "Clayton Christensen",
+      "type": "Person",
+      "description": "Harvard Business School professor, founder of disruptive innovation theory",
+      "attributes": {
+        "birth_year": 1952,
+        "death_year": 2020,
+        "nationality": "American",
+        "education": ["Brigham Young University", "Harvard Business School"],
+        "main_achievements": [
+          "Disruptive innovation theory",
+          "Innovator's dilemma concept",
+          "Jobs-to-be-done theory",
+          "RPV framework"
+        ],
+        "core_books": [
+          "The Innovator's Dilemma (1997)",
+          "The Innovator's Solution (2003)",
+          "Competing Against Luck (2016)"
+        ],
+        "academic_positions": ["Harvard Business School professor"],
+        "awards": ["Global Thinkers 50", "McKinsey Award"],
+        "influence_domains": [
+          "Innovation management",
+          "Business strategy",
+          "Organizational theory",
+          "Entrepreneurship"
+        ],
+        "importance": "core"
+      }
+    },
+    {
+      "id": "disruptive_innovation",
+      "name": "Disruptive Innovation Theory",
+      "type": "Theory",
+      "description": "Small companies enter from low-end or new markets, eventually disrupt large companies",
+      "attributes": {
+        "proposer": "Clayton Christensen",
+        "year_introduced": 1995,
+        "key_concepts": ["Low-end disruption", "New-market disruption", "Value networks"],
+        "publication": "Harvard Business Review article (1995)",
+        "book": "The Innovator's Dilemma (1997)",
+        "core_insight": "Good management causes failure",
+        "application_domains": ["Technology", "Manufacturing", "Services", "Retail"],
+        "importance": "core"
+      }
+    },
+    {
+      "id": "innovators_dilemma",
+      "name": "Innovator's Dilemma",
+      "type": "Theory",
+      "description": "Paradox where good management leads to company failure",
+      "attributes": {
+        "proposer": "Clayton Christensen",
+        "year_introduced": 1997,
+        "key_concepts": ["Resource dependence", "Process rigidity", "Values conflict"],
+        "book": "The Innovator's Dilemma",
+        "core_paradox": "Doing everything right leads to failure",
+        "solution": "Establish independent innovation units",
+        "typical_cases": ["Kodak", "Nokia", "Blockbuster"],
+        "importance": "core"
+      }
+    },
+    {
+      "id": "jobs_to_be_done",
+      "name": "Jobs-to-Be-Done Theory",
+      "type": "Theory",
+      "description": "People 'hire' products to get specific jobs done",
+      "attributes": {
+        "proposer": "Clayton Christensen",
+        "year_introduced": 2003,
+        "key_concepts": ["Job identification", "Circumstance analysis", "Solution design"],
+        "book": "Competing Against Luck (2016)",
+        "core_insight": "Don't ask what customers want, observe what they do",
+        "application_domains": ["Product design", "Marketing", "Innovation"],
+        "classic_case": "Milkshake morning commute job",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "rpv_framework",
+      "name": "RPV Framework",
+      "type": "Framework",
+      "description": "Resources-Processes-Values organizational capability analysis",
+      "attributes": {
+        "proposer": "Clayton Christensen",
+        "year_introduced": 1997,
+        "components": ["Resources", "Processes", "Values"],
+        "purpose": "Diagnose why organizations cannot innovate",
+        "application": ["Organizational design", "Innovation management", "Change management"],
+        "insight": "Capabilities determine what organizations can/cannot do",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "hard_disk_industry",
+      "name": "Hard Disk Industry",
+      "type": "Industry",
+      "description": "Classic disruptive innovation case study",
+      "attributes": {
+        "time_period": "1978-1995",
+        "disruption_waves": ["8-inch → 5.25-inch", "5.25-inch → 3.5-inch", "3.5-inch → 2.5-inch"],
+        "pattern": "Each wave: small companies disrupt large companies",
+        "key_insight": "Performance overshoot enables disruption",
+        "data_source": "Christensen's doctoral research",
+        "significance": "Foundational case for disruptive theory",
+        "importance": "core"
+      }
+    },
+    {
+      "id": "steel_industry",
+      "name": "Steel Industry",
+      "type": "Industry",
+      "description": "Mini-mills disrupt integrated steel mills",
+      "attributes": {
+        "time_period": "1970-1990",
+        "disruptor": "Nucor Steel (mini-mill)",
+        "disruption_path": "Rebar → angles → bars → sheets",
+        "technology": "Electric arc furnace",
+        "pattern": "Low-end disruption moving upmarket",
+        "significance": "Manufacturing industry disruption example",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "kodak",
+      "name": "Kodak",
+      "type": "Company",
+      "description": "Film photography giant disrupted by digital",
+      "attributes": {
+        "founded_year": 1888,
+        "peak_year": 1996,
+        "bankruptcy_year": 2012,
+        "irony": "Invented digital camera (1975)",
+        "failure_reasons": ["Resource dependence", "Process conflict", "Values misalignment"],
+        "significance": "Classic innovator's dilemma case",
+        "lesson": "Technological leadership ≠ market success",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "nokia",
+      "name": "Nokia",
+      "type": "Company",
+      "description": "Feature phone leader disrupted by smartphones",
+      "attributes": {
+        "peak_market_share": "40% (2007)",
+        "acquisition_year": 2013,
+        "acquirer": "Microsoft",
+        "failure_reasons": ["Organizational inertia", "Ecosystem weakness", "Strategic misjudgment"],
+        "significance": "Mobile industry disruption case",
+        "lesson": "Market leadership doesn't guarantee survival",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "type": "Company",
+      "description": "DVD-by-mail to streaming self-disruption",
+      "attributes": {
+        "founded_year": 1997,
+        "disruption_target": "Blockbuster",
+        "self_disruption": "DVD → streaming transition",
+        "pattern": "New-market disruption then self-disruption",
+        "significance": "Successful disruption and self-reinvention",
+        "lesson": "Better to disrupt yourself than be disrupted",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "type": "Company",
+      "description": "Online retail platform disruption",
+      "attributes": {
+        "founded_year": 1994,
+        "entry_market": "Online books",
+        "expansion_path": "Books → everything store → platform",
+        "disruption_targets": ["Brick-and-mortar retail", "Traditional publishing"],
+        "pattern": "Platform disruption from low-margin entry",
+        "significance": "E-commerce disruption case",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "the_innovators_dilemma_book",
+      "name": "The Innovator's Dilemma",
+      "type": "Book",
+      "description": "Christensen's seminal work",
+      "attributes": {
+        "publication_year": 1997,
+        "author": "Clayton Christensen",
+        "publisher": "Harvard Business Review Press",
+        "awards": ["Global Business Book Award"],
+        "impact": "One of most influential business books",
+        "translations": "Over 20 languages",
+        "sales": "Over 1 million copies",
+        "importance": "core"
+      }
+    },
+    {
+      "id": "sustaining_innovation",
+      "name": "Sustaining Innovation",
+      "type": "Concept",
+      "description": "Improving existing products for existing customers",
+      "attributes": {
+        "definition": "Innovation that makes good products better",
+        "contrast": "vs Disruptive innovation",
+        "characteristics": ["Incremental improvements", "Serves existing customers", "Higher profit margins"],
+        "typical_companies": ["Established market leaders"],
+        "risk": "May miss disruptive opportunities",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "low_end_disruption",
+      "name": "Low-End Disruption",
+      "type": "Concept",
+      "description": "Entering from low-margin markets",
+      "attributes": {
+        "definition": "Disruption starting from least profitable market segments",
+        "characteristics": ["Lower performance initially", "Lower cost", "Simpler solutions"],
+        "target_customers": ["Overserved customers", "Price-sensitive segments"],
+        "upward_movement": "Improves performance, moves upmarket",
+        "examples": ["Mini-mills in steel", "5.25-inch hard disks"],
+        "importance": "important"
+      }
+    },
+    {
+      "id": "new_market_disruption",
+      "name": "New-Market Disruption",
+      "type": "Concept",
+      "description": "Creating new markets for non-consumers",
+      "attributes": {
+        "definition": "Disruption by creating entirely new markets",
+        "characteristics": ["Serves non-consumers", "Creates new demand", "Different value proposition"],
+        "target_customers": ["People with no good solutions"],
+        "examples": ["Personal computers", "Digital cameras", "Online retail"],
+        "significance": "Creates new growth markets",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "non_consumers",
+      "name": "Non-Consumers",
+      "type": "Concept",
+      "description": "People without access to existing solutions",
+      "attributes": {
+        "definition": "Potential customers currently not consuming",
+        "reasons": ["Too expensive", "Too complex", "Inaccessible", "Inconvenient"],
+        "opportunity": "Largest untapped market potential",
+        "innovation_approach": "Simplify, reduce cost, increase accessibility",
+        "examples": ["Pre-PC computer users", "Pre-digital photography users"],
+        "importance": "secondary"
+      }
+    },
+    {
+      "id": "value_networks",
+      "name": "Value Networks",
+      "type": "Concept",
+      "description": "Context within which firms compete",
+      "attributes": {
+        "definition": "The context within which a firm establishes its cost structure and operating processes",
+        "components": ["Suppliers", "Distribution channels", "Customers"],
+        "insight": "Disruption creates new value networks",
+        "implication": "Competition between value networks, not just products",
+        "examples": ["PC vs mainframe value networks"],
+        "importance": "secondary"
+      }
+    },
+    {
+      "id": "organizational_capabilities",
+      "name": "Organizational Capabilities",
+      "type": "Concept",
+      "description": "What organizations can and cannot do",
+      "attributes": {
+        "definition": "Inherent abilities and limitations of organizations",
+        "framework": "RPV (Resources, Processes, Values)",
+        "insight": "Capabilities determine innovation success",
+        "implication": "Need different organizations for different innovations",
+        "application": "Organizational design for innovation",
+        "importance": "important"
+      }
+    },
+    {
+      "id": "disruption_timing",
+      "name": "Disruption Timing",
+      "type": "Concept",
+      "description": "When disruption occurs and why",
+      "attributes": {
+        "key_factor": "Performance overshoot",
+        "mechanism": "Existing products exceed what mainstream customers need",
+        "enabler": "Creates space for good enough alternatives",
+        "timeframe": "Typically 5-15 years",
+        "prediction": "Difficult but patterns identifiable",
+        "importance": "secondary"
+      }
+    },
+    {
+      "id": "innovation_portfolio",
+      "name": "Innovation Portfolio",
+      "type": "Concept",
+      "description": "Balancing different types of innovation",
+      "attributes": {
+        "components": ["Sustaining innovation", "Disruptive innovation", "Efficiency innovation"],
+        "balance_challenge": "Resource allocation between types",
+        "organizational_design": "Different units for different innovations",
+        "management_approach": "Different metrics and processes",
+        "strategic_importance": "Long-term survival requires portfolio",
+        "importance": "secondary"
+      }
+    }
+  ],
+  "metadata": {
+    "total_entities": 20,
+    "entity_types": {
+      "Person": 1,
+      "Theory": 3,
+      "Framework": 1,
+      "Industry": 2,
+      "Company": 4,
+      "Book": 1,
+      "Concept": 8
+    },
+    "importance_distribution": {
+      "core": 5,
+      "important": 11,
+      "secondary": 4
+    },
+    "created_date": "2026-04-20",
+    "version": "1.0",
+    "source": "Clayton Christensen research summary and public information"
+  }
+}
